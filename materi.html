@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materi 10 Modul IoT — ROBO LAB</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/materi.css">
+  <link rel="stylesheet" href="styles/ai-assistant.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span>⚡ ROBO LAB</span>
+        <span class="brand-badge">Materi IoT</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Homepage</a>
+        <a class="nav-link active" href="materi.html">Materi</a>
+        <a class="nav-link" href="lab-praktikum.html">Lab Praktikum</a>
+        <a class="nav-link" href="quizz.html">Quizz</a>
+        <a class="nav-link" href="games.html">Games</a>
+        <button class="theme-btn" id="themeToggle" type="button">🌙 Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="mod-sidebar">
+      <div class="progress-box">
+        <div class="progress-head">
+          <span>Progres Belajar IoT</span>
+          <span id="progText">0/10 Selesai</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progFill"></div>
+        </div>
+      </div>
+
+      <input class="mod-search" id="modSearch" type="search" placeholder="Cari modul atau topik IoT...">
+      <div class="level-filters" id="levelFilters">
+        <button type="button" class="lvl-pill active" data-lvl="Semua">Semua</button>
+        <button type="button" class="lvl-pill" data-lvl="Dasar">Dasar</button>
+        <button type="button" class="lvl-pill" data-lvl="Menengah">Menengah</button>
+        <button type="button" class="lvl-pill" data-lvl="Lanjut">Lanjut</button>
+      </div>
+      <div class="mod-list" id="modList"></div>
+    </aside>
+
+    <main class="mod-content" id="modContent"></main>
+  </div>
+
+  <script src="js/materi-interactive.js"></script>
+  <script src="js/materi.js"></script>
+  <script src="js/ai-assistant.js"></script>
+</body>
+</html>

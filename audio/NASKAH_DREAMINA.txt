@@ -1,0 +1,93 @@
+============================================================
+NASKAH NARASI VOICE AI DREAMINA — ROBO LAB (MODUL 1 - 10)
+============================================================
+Petunjuk:
+1. Buka Dreamina AI (Text-to-Speech / Audio) dan pilih suara Bahasa Indonesia.
+2. Copy-paste naskah di bawah ini untuk masing-masing bagian atau per modul.
+3. Ekspor sebagai MP3 dan simpan di folder:
+   C:\Users\RADITAMA\.gemini\antigravity\scratch\robo-lab-web\audio\
+   - Jika 1 file per bagian (PALING SINKRON):
+     modul-1-1.mp3, modul-1-2.mp3, modul-1-3.mp3 ... s/d modul-10-3.mp3
+   - Atau jika 1 file per modul (~18 detik):
+     modul-1.mp3 ... s/d modul-10.mp3
+============================================================
+
+[MODUL 1 — Pengenalan IoT, Mikrokontroler & Breadboard]
+- modul-1-1.mp3:
+Bagian satu. Sensor membaca kondisi lingkungan seperti suhu atau jarak, lalu mengirim datanya ke mikrokontroler.
+- modul-1-2.mp3:
+Bagian dua. Modul ESP32 mengolah data sensor dan mengirimkannya lewat jaringan Wi-Fi menuju cloud dashboard.
+- modul-1-3.mp3:
+Bagian tiga. Pada breadboard, lubang tengah terhubung vertikal per kolom, sedangkan rel daya atas terhubung horizontal.
+
+[MODUL 2 — Dasar Elektronika, Hukum Ohm & Resistor]
+- modul-2-1.mp3:
+Bagian satu. Pin lima volt Arduino mendorong arus ke lampu LED. Tanpa resistor, arus listrik menjadi terlalu besar dan bisa merusak komponen.
+- modul-2-2.mp3:
+Bagian dua. Resistor dua ratus dua puluh ohm membatasi arus sesuai hukum Ohm agar LED tetap aman.
+- modul-2-3.mp3:
+Bagian tiga. Dengan arus sekitar tiga belas koma enam miliampere, lampu LED menyala terang dan awet.
+
+[MODUL 3 — Digital Output: Indikator Status LED & Buzzer]
+- modul-3-1.mp3:
+Bagian satu. Perintah digital write high mengirim tegangan lima volt ke pin tiga belas sehingga lampu LED menyala.
+- modul-3-2.mp3:
+Bagian dua. Perintah digital write low menurunkan tegangan ke nol volt sehingga membentuk pola kedip digital.
+- modul-3-3.mp3:
+Bagian tiga. Perintah tone delapan ratus delapan puluh hertz membunyikan suara alarm pada buzzer.
+
+[MODUL 4 — Digital Input: Push Button & Sensor Gerak PIR]
+- modul-4-1.mp3:
+Bagian satu. Saat ruangan kosong, sensor gerak PIR menjaga sinyal keluaran tetap pada kondisi rendah atau nol volt.
+- modul-4-2.mp3:
+Bagian dua. Ketika ada orang melintas di depan sensor inframerah, sinyal keluaran langsung berubah menjadi tinggi.
+- modul-4-3.mp3:
+Bagian tiga. Arduino membaca sinyal tersebut lalu mengaktifkan alarm keamanan secara otomatis.
+
+[MODUL 5 — Analog Input & PWM: Potensiometer, RGB LED & Servo]
+- modul-5-1.mp3:
+Bagian satu. Putaran potensiometer mengubah tegangan analog menjadi angka nol sampai seribu dua puluh tiga pada pin analog nol.
+- modul-5-2.mp3:
+Bagian dua. Fungsi map mengubah rentang angka tersebut menjadi sudut putaran servo dari nol hingga seratus delapan puluh derajat.
+- modul-5-3.mp3:
+Bagian tiga. Sinyal modulasi lebar pulsa menggerakkan lengan motor servo secara presisi.
+
+[MODUL 6 — Monitoring Lingkungan IoT: Sensor Suhu & Kelembapan DHT11]
+- modul-6-1.mp3:
+Bagian satu. Sensor suhu dan kelembapan mengukur temperatur ruangan dalam derajat Celcius serta kelembapan udara dalam persen.
+- modul-6-2.mp3:
+Bagian dua. Ketika suhu ruangan naik melewati batas tiga puluh derajat, logika kendali aktif secara otomatis.
+- modul-6-3.mp3:
+Bagian tiga. Kipas pendingin langsung berputar untuk menjaga suhu ruangan tetap stabil.
+
+[MODUL 7 — Sensor Jarak Ultrasonik HC-SR04 (Smart Parking)]
+- modul-7-1.mp3:
+Bagian satu. Pin pemicu pada sensor ultrasonik memancarkan gelombang suara berfrekuensi tinggi ke depan.
+- modul-7-2.mp3:
+Bagian dua. Gelombang suara memantul saat mengenai objek lalu diterima kembali oleh pin penerima.
+- modul-7-3.mp3:
+Bagian tiga. Jarak benda dihitung dari waktu pantul gelombang suara dalam satuan sentimeter.
+
+[MODUL 8 — Display IoT: Komunikasi I2C pada LCD 16x2 & OLED SSD1306]
+- modul-8-1.mp3:
+Bagian satu. Komunikasi dua kabel sangat hemat pin karena hanya memakai jalur data dan jalur clock.
+- modul-8-2.mp3:
+Bagian dua. Sinyal clock menyinkronkan pengiriman bit data menuju layar penampil.
+- modul-8-3.mp3:
+Bagian tiga. Layar menampilkan bacaan suhu dan status perangkat secara langsung.
+
+[MODUL 9 — Otomatisasi Daya & Aktuator: Relay Module & Motor DC]
+- modul-9-1.mp3:
+Bagian satu. Sinyal kecil lima volt dari Arduino mengaktifkan kumparan elektromagnetik di dalam modul relai.
+- modul-9-2.mp3:
+Bagian dua. Saklar internal relai menutup sehingga dapat mengalirkan daya ke beban yang lebih besar dengan aman.
+- modul-9-3.mp3:
+Bagian tiga. Pengatur kecepatan mengatur putaran baling-baling motor arus searah.
+
+[MODUL 10 — Konektivitas IoT ESP32: Wi-Fi, JSON & Protokol MQTT]
+- modul-10-1.mp3:
+Bagian satu. Papan mikrokontroler terhubung ke jaringan Wi-Fi untuk mengakses internet.
+- modul-10-2.mp3:
+Bagian dua. Data sensor dikemas menjadi format data terstruktur lalu dikirim ke server broker.
+- modul-10-3.mp3:
+Bagian tiga. Dasbor web menerima data tersebut secara langsung untuk menampilkan grafik pemantauan.

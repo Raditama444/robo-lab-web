@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lab Praktikum — ROBO LAB 3D Simulator</title>
+  <link rel="stylesheet" href="styles/lab.css">
+  <link rel="stylesheet" href="styles/ai-assistant.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span>⚡ ROBO LAB</span>
+        <span class="brand-badge">Lab 3D</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Homepage</a>
+        <a class="nav-link" href="materi.html">Materi</a>
+        <a class="nav-link active" href="lab-praktikum.html">Lab Praktikum</a>
+        <a class="nav-link" href="quizz.html">Quizz</a>
+        <a class="nav-link" href="games.html">Games</a>
+        <button class="theme-btn" id="themeBtn" type="button" onclick="toggleTheme()" title="Ubah tema">🌙 Tema Gelap</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="app">
+    <div id="tb">
+      <b>⚡ ROBO LAB 3D</b>
+      <button id="bs" class="on" onclick="setM('sel')">🖐 Pilih</button>
+      <button id="bw" onclick="setM('wire')">🔌 Kabel</button>
+      <button onclick="rot()">⟳ Putar</button>
+      <button onclick="del()">🗑 Hapus</button>
+      <button onclick="undo()" title="Undo (Ctrl+Z)">↶</button>
+      <button onclick="redo()" title="Redo (Ctrl+Y)">↷</button>
+      <button onclick="zm(.8)" title="Perbesar">＋</button>
+      <button onclick="zm(1.25)" title="Perkecil">－</button>
+      <button onclick="camR()">⌂ Kamera</button>
+      <select id="ql" onchange="setQ(this.value)" title="Kualitas grafik">
+        <option value="ultra">💎 Ultra HD</option>
+        <option value="hd">✨ HD</option>
+        <option value="std">Standar</option>
+      </select>
+      <button onclick="shot()" title="Simpan gambar resolusi tinggi">📷 Foto</button>
+      <select id="wc" onchange="wcol(this.value)">
+        <option value="auto">Warna kabel: otomatis</option>
+        <option>red</option>
+        <option>black</option>
+        <option>green</option>
+        <option>blue</option>
+        <option>yellow</option>
+        <option>orange</option>
+        <option>white</option>
+      </select>
+      <button onclick="runCheck()">✔ Cek Rangkaian</button>
+      <button onclick="tg()">💻 Kode &amp; Simulasi</button>
+      <select id="pj" onchange="loadP(this.value)"></select>
+      <button onclick="newC()">＋ Baru</button>
+    </div>
+
+    <div id="mid">
+      <aside id="inv"></aside>
+      <div id="stage">
+        <canvas id="cv"></canvas>
+        <div id="tip"></div>
+        <div id="gd"></div>
+        <div id="dock"></div>
+        <div id="toast"></div>
+      </div>
+      <aside id="pp"></aside>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="js/lab-components.js"></script>
+  <script src="js/lab-sim.js"></script>
+  <script src="js/ai-assistant.js"></script>
+</body>
+</html>

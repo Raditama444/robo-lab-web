@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROBO LAB — Platform Belajar Robotika &amp; IoT 3D</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/ai-assistant.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span>⚡ ROBO LAB</span>
+        <span class="brand-badge">IoT &amp; 3D Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a class="nav-link active" href="index.html">Homepage</a>
+        <a class="nav-link" href="materi.html">Materi</a>
+        <a class="nav-link" href="lab-praktikum.html">Lab Praktikum</a>
+        <a class="nav-link" href="quizz.html">Quizz</a>
+        <a class="nav-link" href="games.html">Games</a>
+        <button class="theme-btn on" id="cursorToggle" type="button" title="Aktif/nonaktifkan kursor interaktif">✨ Kursor Interaktif</button>
+        <button class="theme-btn" id="themeToggle" type="button">🌙 Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PARALLAX HERO -->
+    <section class="hero" id="heroParallax">
+      <div class="px-layer px-grid" data-px="0.06"></div>
+      <div class="px-layer">
+        <div class="px-orb px-orb-1" data-px="-0.14"></div>
+        <div class="px-orb px-orb-2" data-px="0.16"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">✦ Platform Robotika &amp; IoT 3D + ROBO AI</div>
+          <h1>Rancang, Pelajari, dan Simulasikan Sistem <span>IoT &amp; Robotika 3D</span></h1>
+          <p>
+            Ekosistem pembelajaran terpadu dengan 10 modul IoT, Lab Praktikum 3D interaktif, Quizz 4 mode (Tebak Soal, Resistor, Pinout &amp; Hukum Ohm), ruang Games yang siap dikembangkan, serta asisten built-in <b>ROBO AI</b>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="lab-praktikum.html">🚀 Buka Lab Praktikum 3D</a>
+            <a class="btn btn-secondary" href="materi.html">📚 Buka 10 Modul IoT</a>
+            <button class="btn btn-gemini" type="button" onclick="openRoboAI()">✦ Tanya ROBO AI</button>
+          </div>
+          <div class="px-badge-strip">
+            <a class="px-chip" href="lab-praktikum.html?preset=3">📡 HC-SR04 · Ultrasonik</a>
+            <a class="px-chip" href="materi.html?modul=10">⚡ ESP32 · Wi-Fi + MQTT</a>
+            <a class="px-chip" href="lab-praktikum.html?preset=4">🖥️ I2C · SDA / SCL</a>
+            <a class="px-chip" href="quizz.html">📝 Quizz 4 Mode</a>
+          </div>
+        </div>
+
+        <div class="hero-card" id="heroTiltCard">
+          <div class="hero-card-header">
+            <span>ROBO LAB Studio</span>
+            <span class="status-dot">Semua Modul Sinkron</span>
+          </div>
+          <div class="spec-list">
+            <a class="spec-item" href="materi.html">
+              <b>10 Modul IoT →</b>
+              <span>Dasar Breadboard, Sensor, Aktuator, I2C, hingga ESP32 MQTT</span>
+            </a>
+            <a class="spec-item" href="lab-praktikum.html">
+              <b>Lab 3D Interaktif →</b>
+              <span>16 komponen, kabel jumper 3D, cek korsleting &amp; kode Arduino</span>
+            </a>
+            <a class="spec-item" href="quizz.html">
+              <b>Quizz (4 Mode) →</b>
+              <span>Tebak Soal, Tebak Resistor, Tebak Pinout IoT &amp; Hukum Ohm</span>
+            </a>
+            <button class="spec-item" type="button" onclick="openRoboAI()">
+              <b>ROBO AI Built-in →</b>
+              <span>Asisten pintar siap pakai langsung tanpa perlu memasukkan API Key</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARALLAX ARCHITECTURE FLOW BAND -->
+    <section class="parallax-band" id="flowBand">
+      <div class="container">
+        <div class="band-head reveal">
+          <h2>Alur Belajar &amp; Ekosistem IoT ROBO LAB</h2>
+          <p>Dari teori dasar IoT hingga praktik breadboard 3D, evaluasi Quizz 4 mode, dan bantuan ROBO AI.</p>
+        </div>
+        <div class="flow-grid" id="flowGrid">
+          <div class="flow-card">
+            <span class="flow-num">01 · TEORI</span>
+            <h3>10 Modul IoT</h3>
+            <p>Kuasai dasar listrik, pinout Arduino/ESP32, sensor lingkungan, hingga MQTT Cloud.</p>
+          </div>
+          <div class="flow-card">
+            <span class="flow-num">02 · PRAKTIK</span>
+            <h3>Lab 3D Breadboard</h3>
+            <p>Pasang komponen &amp; kabel 3D, uji logika C++, dan cek korsleting secara real-time.</p>
+          </div>
+          <div class="flow-card">
+            <span class="flow-num">03 · QUIZZ</span>
+            <h3>4 Mode Evaluasi</h3>
+            <p>Tebak Soal, Tebak Resistor, Tebak Pinout IoT, dan Hitung Hukum Ohm dalam satu tempat.</p>
+          </div>
+          <div class="flow-card">
+            <span class="flow-num">04 · ASISTEN AI</span>
+            <h3>ROBO AI Built-in</h3>
+            <p>Langsung tanya seputar IoT, diagnosa Lab 3D, coding, hingga hitungan tanpa perlu API Key.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE LAUNCHER -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>Pilih Ruang Kerja Aplikasi</h2>
+            <p>Setiap fitur memiliki halaman aplikasi tersendiri agar belajar dan praktikum lebih fokus.</p>
+          </div>
+        </div>
+        <div class="grid-4">
+          <article class="card reveal">
+            <div class="card-icon">📚</div>
+            <span class="tag ready">10 Modul IoT</span>
+            <h3>Materi IoT</h3>
+            <p>Pelajari 10 modul IoT bertahap lengkap dengan tabel wiring, contoh kode, dan pelacak progres.</p>
+            <a class="btn btn-secondary" href="materi.html" style="margin-top:auto;">Buka Materi →</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🧪</div>
+            <span class="tag ready">Simulator 3D</span>
+            <h3>Lab Praktikum</h3>
+            <p>Workspace 3D breadboard untuk merangkai Arduino Uno &amp; ESP32 serta simulasi kode C++.</p>
+            <a class="btn btn-primary" href="lab-praktikum.html" style="margin-top:auto;">Masuk Lab →</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">📝</div>
+            <span class="tag ready">4 Mode Latihan</span>
+            <h3>Quizz</h3>
+            <p>Satu fitur terpadu berisi 4 mode terpisah: <b>Tebak Soal</b>, <b>Tebak Resistor</b>, <b>Tebak Pinout IoT</b>, dan <b>Hitung Hukum Ohm</b>.</p>
+            <a class="btn btn-secondary" href="quizz.html" style="margin-top:auto;">Buka Quizz →</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🎮</div>
+            <span class="tag">Segera Hadir</span>
+            <h3>Games</h3>
+            <p>Ruang khusus mini games robotika &amp; elektronika (saat ini dikosongkan untuk pengembangan berikutnya).</p>
+            <a class="btn btn-secondary" href="games.html" style="margin-top:auto;">Lihat Games →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI ASSISTANT BANNER -->
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="lab-banner reveal">
+          <div>
+            <span class="tag ready" style="margin-bottom:10px;">✦ ROBO AI · Siap Pakai Langsung</span>
+            <h3>Asisten AI Built-in di Seluruh Halaman</h3>
+            <p>
+              <b>ROBO AI</b> langsung aktif tanpa perlu memasukkan API Key — bantu cek rangkaian 3D, tanya pin I2C, contoh kode sensor, hingga hitungan cepat &amp; konversi.
+            </p>
+          </div>
+          <button class="btn btn-gemini" type="button" onclick="openRoboAI()">✦ Mulai Chat dengan ROBO AI</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      ROBO LAB — Platform Edukasi Robotika &amp; IoT 3D
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      function applyTheme(t) {
+        if (t === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          btn.textContent = '☀️ Tema Terang';
+        } else {
+          root.setAttribute('data-theme', 'light');
+          btn.textContent = '🌙 Tema Gelap';
+        }
+      }
+      let saved = 'light';
+      try {
+        saved = localStorage.getItem('robolab_theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      applyTheme(saved);
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('robolab_theme', next); } catch (e) {}
+        applyTheme(next);
+      });
+    })();
+  </script>
+  <script src="js/parallax.js"></script>
+  <script src="js/ai-assistant.js"></script>
+</body>
+</html>

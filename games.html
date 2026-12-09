@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games — ROBO LAB</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/games.css">
+  <link rel="stylesheet" href="styles/ai-assistant.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span>⚡ ROBO LAB</span>
+        <span class="brand-badge">Games</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Homepage</a>
+        <a class="nav-link" href="materi.html">Materi</a>
+        <a class="nav-link" href="lab-praktikum.html">Lab Praktikum</a>
+        <a class="nav-link" href="quizz.html">Quizz</a>
+        <a class="nav-link active" href="games.html">Games</a>
+        <button class="theme-btn" id="themeToggle" type="button">🌙 Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="games-wrap">
+    <div class="games-hero">
+      <span class="tag">🎮 Arcade Edukasi IoT</span>
+      <h1>Games — ROBO LAB</h1>
+      <p>Pilih salah satu dari 3 ruang game di bawah untuk berlatih logika kelistrikan, rangkaian IoT, dan eksperimen interaktif.</p>
+    </div>
+
+    <div class="games-hub" id="gamesHub">
+      <button type="button" class="game-card active" data-game="lentera">
+        <div class="game-card-top">
+          <span class="game-icon">🏮</span>
+          <span class="game-num">Games 1</span>
+        </div>
+        <h2>Lentera Desa</h2>
+        <p>Game Three.js 3D WebGL Ringan: Kuis Horor Desa Terkutuk dengan 64 soal IoT, 20 bangunan desa, dan kontrol HP &amp; PC.</p>
+        <span class="game-cta">Mainkan Sekarang →</span>
+      </button>
+
+      <button type="button" class="game-card" data-game="aetheria">
+        <div class="game-card-top">
+          <span class="game-icon">🕯️</span>
+          <span class="game-num">Games 2</span>
+        </div>
+        <h2>Aetheria</h2>
+        <p>Kuis Horror 3D Open World IoT dengan 3 map (Desa, Perkotaan, Gedung Sekolah), radar mini, dan misi bertahan hidup.</p>
+        <a href="https://glittering-lollipop-e4f6a3.netlify.app/">
+          <span class="game-cta">Jelajahi Sekarang →</span>
+        </a>
+      </button>
+
+      <button type="button" class="game-card" data-game="iotcar">
+        <div class="game-card-top">
+          <span class="game-icon">🏎️</span>
+          <span class="game-num">Games 3</span>
+        </div>
+        <h2>IoT Car</h2>
+        <p>Balapan 3D otomatis di 5 sirkuit IoT: jawab kuis cepat untuk mengaktifkan Turbo Boost dan menyalip lawan.</p>
+        <span class="game-cta">Balapan Sekarang →</span>
+      </button>
+    </div>
+
+    <section class="game-arena" id="gameArena"></section>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      function applyTheme(t) {
+        if (t === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          btn.textContent = '☀️ Tema Terang';
+        } else {
+          root.setAttribute('data-theme', 'light');
+          btn.textContent = '🌙 Tema Gelap';
+        }
+      }
+      let saved = 'light';
+      try {
+        saved = localStorage.getItem('robolab_theme') ||
+          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      applyTheme(saved);
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('robolab_theme', next); } catch (e) {}
+        applyTheme(next);
+      });
+    })();
+  </script>
+  <script src="js/games.js"></script>
+  <script src="js/ai-assistant.js"></script>
+</body>
+</html>
