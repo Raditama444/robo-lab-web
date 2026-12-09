@@ -189,25 +189,20 @@
   let aetheriaLaunched = false;
   let iotCarLaunched = false;
 
+  function resolveGameUrl(httpPath, fileFallback) {
+    return location.protocol.startsWith('http') ? httpPath : fileFallback;
+  }
+
   function getLenteraUrl() {
-    if (location.protocol.startsWith('http')) {
-      return '/games/lentera-desa/index.html';
-    }
-    return 'http://127.0.0.1:4173/games/lentera-desa/index.html';
+    return resolveGameUrl('/games/lentera-desa/index.html', 'http://127.0.0.1:4173/games/lentera-desa/index.html');
   }
 
   function getAetheriaUrl() {
-    if (location.protocol.startsWith('http')) {
-      return '/games/aetheria/index.html';
-    }
-    return 'http://127.0.0.1:4173/games/aetheria/index.html';
+    return resolveGameUrl('/games/aetheria.html', 'games/aetheria.html');
   }
 
   function getIoTCarUrl() {
-    if (location.protocol.startsWith('http')) {
-      return '/games/iot-car.html';
-    }
-    return 'games/iot-car.html';
+    return resolveGameUrl('/games/iot-car.html', 'games/iot-car.html');
   }
 
   function renderEmbeddedGame(arena, cfg) {
@@ -309,7 +304,7 @@
       splashTitle: 'Aetheria: Kuis Horror 3D IoT',
       splashDesc: 'Jelajahi 3 map open-world 3D (<b>Map Desa</b>, <b>Map Perkotaan</b>, &amp; <b>Map Gedung Sekolah</b>), temukan titik soal IoT di radar mini, dan hindari Hantu Pemburu!',
       launchLabel: '▶ Mulai Game 3D Aetheria',
-      splashNote: 'Dimuat langsung dari server lokal dan mendukung layar penuh.',
+      splashNote: 'Versi standalone tunggal (Three.js 3D), cepat dimuat di HP &amp; PC dan mendukung layar penuh.',
       controls: [
         '<b>WASD / Panah</b> Berjalan',
         '<b>Mouse / Drag</b> Kamera 360°',
